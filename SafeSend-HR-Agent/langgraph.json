@@ -1,0 +1,8 @@
+{
+  "dependencies": ["./backend"],
+  "graphs": {
+    "mission": "./backend/mission/agent.py:build_mission_agent"
+  },
+  "env": "./backend/.env",
+  "python_version": "3.11"
+}
